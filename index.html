@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Md Belal Hussain — professional portfolio">
+  <meta name="theme-color" content="#ffffff">
+  <title>Md Belal Hussain | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="header">
+  <nav class="nav wrap">
+    <a class="brand" href="#home"><span class="brand-mark">B</span><span data-profile="name">Md Belal Hussain</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <div class="nav-links" id="navLinks">
+      <a href="#about" data-i18n="navAbout">About</a>
+      <a href="#skills" data-i18n="navSkills">Skills</a>
+      <a href="#projects" data-i18n="navProjects">Projects</a>
+      <a href="#contact" data-i18n="navContact">Contact</a>
+      <a class="nav-linkedin" data-linkedin href="https://www.linkedin.com/in/md-belal-hussain-bb85b4449" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section class="hero wrap" id="home">
+    <div class="hero-copy">
+      <p class="eyebrow"><span></span><span data-i18n="eyebrow">HELLO, I'M</span></p>
+      <h1><span data-profile="name">Md Belal Hussain</span><br><em data-profile="title">Your Professional Title</em></h1>
+      <p class="intro" data-profile="intro">I’m interested in security, investigations, technology, and continuous learning.</p>
+      <div class="actions">
+        <a class="btn primary" href="#projects"><span data-i18n="seeWork">Explore my work</span> ↗</a>
+        <a class="btn secondary" href="#contact" data-i18n="getInTouch">Get in touch</a>
+      </div>
+      <div class="social-line">
+        <a data-linkedin href="https://www.linkedin.com/in/md-belal-hussain-bb85b4449" target="_blank" rel="noopener noreferrer" data-i18n="linkedinProfile">LinkedIn profile ↗</a>
+        <span class="dot"></span><span data-profile="location">Bangladesh</span>
+      </div>
+    </div>
+    <div class="hero-art">
+      <div class="glow"></div>
+      <div class="portrait">
+        <img id="profileImage" src="assets/profile-placeholder.svg" alt="Profile placeholder">
+        <label for="photoInput" class="photo-button"><span>＋</span> <span data-i18n="changePhoto">Change photo</span></label>
+        <input id="photoInput" type="file" accept="image/*" hidden>
+      </div>
+      <div class="availability"><i></i><span><b data-i18n="openTo">Open to opportunities</b><small data-i18n="connectLine">Let’s connect and share ideas.</small></span></div>
+      <div class="portfolio-stamp">PORTFOLIO / <span id="yearHero">2026</span></div>
+    </div>
+  </section>
+
+  <section class="stats">
+    <div class="wrap stats-inner">
+      <div><b>01</b><span data-i18n="stat1">Curiosity first</span></div>
+      <div><b>100%</b><span data-i18n="stat2">Commitment to learning</span></div>
+      <div><b>∞</b><span data-i18n="stat3">Ideas to explore</span></div>
+    </div>
+  </section>
+
+  <section class="section wrap" id="about">
+    <div class="section-head"><p class="eyebrow" data-i18n="aboutEyebrow">01 / ABOUT</p><h2 data-i18n="aboutTitle">A little about <em>me.</em></h2></div>
+    <div class="about-grid">
+      <h3 data-profile="aboutLead">Curiosity, consistency, and continuous improvement shape the way I learn.</h3>
+      <div><p data-profile="aboutText">I’m developing my knowledge in technology, security, and investigations. This portfolio is a place to share my learning journey, interests, and future projects.</p><a class="inline-link" data-linkedin href="https://www.linkedin.com/in/md-belal-hussain-bb85b4449" target="_blank" rel="noopener noreferrer"><span data-i18n="connectLinkedIn">Connect with me on LinkedIn</span> ↗</a></div>
+    </div>
+  </section>
+
+  <section class="section soft" id="skills">
+    <div class="wrap">
+      <div class="section-head"><p class="eyebrow" data-i18n="skillsEyebrow">02 / WHAT I EXPLORE</p><h2 data-i18n="skillsTitle">Skills & <em>interests.</em></h2><p class="subhead" data-i18n="skillsIntro">Areas I’m interested in learning and developing.</p></div>
+      <div class="skill-grid">
+        <article class="skill"><span>01</span><div class="symbol">⌁</div><h3 data-i18n="skillTitle">Security and Investigations</h3><p data-i18n="skillDescription">An area of interest in careful research, observation, and analysis.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section wrap" id="projects">
+    <div class="section-head split-head"><div><p class="eyebrow" data-i18n="projectEyebrow">03 / SELECTED WORK</p><h2 data-i18n="projectTitle">Learning <em>projects.</em></h2></div><p class="subhead" data-i18n="projectIntro">Examples and practice projects can be showcased here as you build them.</p></div>
+    <div class="project-grid">
+      <article class="project">
+        <div class="project-image blue-art"><small data-i18n="project01">PROJECT / 01</small><div class="browser-art"><span>● ● ●</span><i></i><i></i><div><b></b><b></b><b></b></div></div><strong>01</strong></div>
+        <div class="project-copy"><div><small data-i18n="projectType1">WEB DESIGN · DEVELOPMENT</small><h3 data-i18n="projectName1">Personal Portfolio</h3><p data-i18n="projectDesc1">A bilingual website presenting a personal profile, interests, and selected work.</p></div><a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub project link">↗</a></div>
+      </article>
+      <article class="project">
+        <div class="project-image dark-art"><small data-i18n="project02">PROJECT / 02</small><div class="shield">◇</div><strong>02</strong></div>
+        <div class="project-copy"><div><small data-i18n="projectType2">RESEARCH · SECURITY</small><h3 data-i18n="projectName2">Security Learning Notes</h3><p data-i18n="projectDesc2">A place to document security concepts, research notes, and practical learning.</p></div><a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub project link">↗</a></div>
+      </article>
+    </div>
+    <p class="note" data-i18n="projectNote">These are sample entries. Replace them with real projects when you are ready.</p>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap contact-inner">
+      <p class="eyebrow" data-i18n="contactEyebrow">04 / GET IN TOUCH</p>
+      <h2 data-i18n="contactTitle">Let’s start a <em>conversation.</em></h2>
+      <p data-profile="contactText">I’m happy to connect, exchange ideas, and explore opportunities to learn and grow.</p>
+      <div class="actions">
+        <a class="btn white" data-email href="mailto:hello@example.com"><span data-i18n="emailMe">Email me</span> ↗</a>
+        <a class="btn outline-white" data-linkedin href="https://www.linkedin.com/in/md-belal-hussain-bb85b4449" target="_blank" rel="noopener noreferrer"><span data-i18n="findLinkedIn">Find me on LinkedIn</span> ↗</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-top">
+    <a class="brand footer-brand" href="#home"><span class="brand-mark">B</span><span data-profile="name">Md Belal Hussain</span></a>
+    <p data-i18n="footerLine">Built with purpose. Always learning.</p>
+    <span>© <span id="year"></span> <span data-profile="name">Md Belal Hussain</span></span>
+  </div>
+  <div class="wrap footer-controls">
+    <div class="control-set"><b data-i18n="language">LANGUAGE</b><button id="english" class="choice selected" aria-pressed="true">English</button><button id="bangla" class="choice" aria-pressed="false">বাংলা</button></div>
+    <div class="control-set"><b data-i18n="appearance">APPEARANCE</b><button id="light" class="choice selected" aria-pressed="true">☀ <span data-i18n="light">Light</span></button><button id="dark" class="choice" aria-pressed="false">☾ <span data-i18n="dark">Dark</span></button></div>
+  </div>
+  <p class="wrap footer-hint" data-i18n="footerHint">Choose your preferred language and display mode.</p>
+</footer>
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
